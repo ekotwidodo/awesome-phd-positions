@@ -225,7 +225,7 @@ PhD Positions in Sweden
 - [Uppsala universitet](https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies?varbiCategory=PhD+positions)
 - [Chalmers University of Technology](https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/)
 - [Stockholm University](https://su.varbi.com/en/what:findjob/?showresult=1&categories=1&checklist=1&orglevel=1&ref=1&nologin=1&nocity=1&nocounty=1&nocountry=1&nolocalefield=1&nolocalegroup=1&hideColumns=town&norefsearch=1&searchtext=&searchtitle=&category=1654&subcompany=undefined)
-- [University of Gothenburg](https://www.gu.se/en/work-at-the-university-of-gothenburg/vacancies)
+- [University of Gothenburg](https://www.gu.se/en/vacancies)
 - [Linköping University](https://liu.se/en/work-at-liu/vacancies)
 - [Malmö University](https://mau.se/en/about-us/job-offers/current-vacancies/)
 - [Umeå University](https://www.umu.se/en/work-with-us/open-positions/?pk=5)
