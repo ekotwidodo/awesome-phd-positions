@@ -31,6 +31,7 @@ We categorize them by country.
 We also find some interesting web portals.
 
 - [EURAXESS](https://euraxess.ec.europa.eu/jobs/search?f%5B0%5D=offer_type%3Ajob_offer&f%5B1%5D=positions%3Aphp_positions)
+-  [European PhD Opportunities Explorer](https://samah-hussien.github.io/european-phd-opportunities-explorer/) - Multilingual guide to PhD supervisors, universities and tracked opportunities in chemistry, natural products and life sciences across 17 European countries. A supervisor listing does not mean an open vacancy; official sources are linked for tracked opportunities.
 - [EURES - EURopean Employment Services](https://europa.eu/eures/portal/jv-se/search?page=1&resultsPerPage=10&orderBy=BEST_MATCH&keywordsEverywhere=phd&requiredLanguages=en(C2)&lang=en)
 - [EuroSys](http://jobs.eurosys.org/#doctoral)
 - [INOMICS](https://inomics.com/search?program=phd-program)
